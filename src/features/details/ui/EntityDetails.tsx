@@ -111,6 +111,10 @@ export function EntityDetails({
               <strong>{formatCurrency(tabDetail.minimumSpend)}</strong>
             </div>
             <div>
+              <span>Ingresso embutido</span>
+              <strong>{formatCurrency(tabDetail.ticketPrice)}</strong>
+            </div>
+            <div>
               <span>Status</span>
               <strong>{tabDetail.active ? "Ativa" : "Inativa"}</strong>
             </div>

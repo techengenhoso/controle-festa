@@ -57,6 +57,7 @@ export function getBalanceTotals(party: Party | undefined, tabs: Tab[]) {
         .filter(item => tabs.some(tab => tab.id === item.tabId))
         .reduce((sum, item) => sum + item.price, 0) ?? 0,
     minimum: tabs.reduce((sum, tab) => sum + getRemainingMinimum(party, tab), 0),
+    tickets: tabs.reduce((sum, tab) => sum + tab.ticketPrice, 0),
   }
 }
 

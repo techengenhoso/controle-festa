@@ -3,6 +3,7 @@ export type Tab = {
   code: string
   nfcCard: string
   minimumSpend: number
+  ticketPrice: number
   active: boolean
   createdAt: string
 }

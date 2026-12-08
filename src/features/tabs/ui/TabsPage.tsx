@@ -41,7 +41,8 @@ export function TabsPage({ party, onCreateTab, onOpenTabDetails }: TabsPageProps
                         <strong className="tab-card-code">{tab.nfcCard}</strong> •{" "}
                       </>
                     )}
-                    Mínimo {formatCurrency(tab.minimumSpend)}
+                    Consumação {formatCurrency(tab.minimumSpend)}
+                    {" • "}Ingresso {formatCurrency(tab.ticketPrice)}
                   </p>
                 </div>
                 <div className="badges">

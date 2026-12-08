@@ -103,10 +103,20 @@ export function EntityForms({
             min="0"
             onChange={e => onTabFormChange({ ...tabForm, minimumSpend: e.target.value })}
             pattern="[0-9.]+(,[0-9]{1,2})?"
-            placeholder="Consumo mínimo"
+            placeholder="Valor da consumação"
             step="0.01"
             type="text"
             value={tabForm.minimumSpend}
+          />
+          <input
+            aria-label="Valor do ingresso"
+            inputMode="decimal"
+            maxLength={12}
+            onChange={e => onTabFormChange({ ...tabForm, ticketPrice: e.target.value })}
+            pattern="[0-9.]+(,[0-9]{1,2})?"
+            placeholder="Valor do ingresso"
+            type="text"
+            value={tabForm.ticketPrice}
           />
           <Button type="submit">Salvar</Button>
         </form>

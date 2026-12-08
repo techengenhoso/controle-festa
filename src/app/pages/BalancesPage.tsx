@@ -4,7 +4,7 @@ import type { Party, Tab } from "../../features/party/model/types"
 type BalancesPageProps = {
   party: Party
   balanceTabs: Tab[]
-  totals: { consumed: number; minimum: number }
+  totals: { consumed: number; minimum: number; tickets: number }
 }
 
 export function BalancesPage(props: BalancesPageProps) {

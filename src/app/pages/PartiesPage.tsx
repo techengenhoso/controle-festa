@@ -18,7 +18,7 @@ export function PartiesPage(props: PartiesPageProps) {
       <div className="party-support">
         <a
           className="party-support-link"
-          href="mailto:techengenhoso@outlook.com?subject=Feedback sobre o Controle de Festa"
+          href="mailto:techengenhoso@outlook.com?subject=Feedback%20sobre%20o%20Controle%20Festa"
         >
           enviar um feedback para a equipe
         </a>

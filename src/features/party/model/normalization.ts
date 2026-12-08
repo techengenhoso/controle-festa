@@ -55,6 +55,7 @@ export function normalizeTab(value: Partial<Tab>): Tab {
     code: limitText(value.code, LIMITS.tabCode, "Comanda"),
     nfcCard: limitText(value.nfcCard, LIMITS.tabNfcCard),
     minimumSpend: numberOrZero(value.minimumSpend),
+    ticketPrice: numberOrZero(value.ticketPrice),
     active: value.active ?? true,
     createdAt: value.createdAt ?? new Date().toISOString(),
   }

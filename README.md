@@ -1,4 +1,4 @@
-# Controle de Festa
+# Controle Festa
 
 Aplicação web em React, TypeScript e Vite para controlar festas, comandas, cardápio, consumos e saldos mínimos. O projeto é uma conversão definitiva para site web e não depende de Expo ou React Native.
 

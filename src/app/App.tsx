@@ -122,6 +122,7 @@ function App() {
             code: tab.code,
             nfcCard: tab.nfcCard,
             minimumSpend: formatCurrencyInput(tab.minimumSpend),
+            ticketPrice: tab.ticketPrice > 0 ? formatCurrencyInput(tab.ticketPrice) : "",
           }
         : newTab()
     )
@@ -184,11 +185,21 @@ function App() {
     const minimumSpend = tabForm.minimumSpend.trim()
       ? parseCurrencyInput(tabForm.minimumSpend)
       : 0
-    if (!activeParty || !tabForm.code.trim() || minimumSpend === null) return
+    const ticketPrice = tabForm.ticketPrice.trim()
+      ? parseCurrencyInput(tabForm.ticketPrice)
+      : 0
+    if (
+      !activeParty ||
+      !tabForm.code.trim() ||
+      minimumSpend === null ||
+      ticketPrice === null
+    )
+      return
     const payload = {
       code: tabForm.code.trim().slice(0, LIMITS.tabCode),
       nfcCard: formatTabCodeInput(tabForm.nfcCard).trim().slice(0, LIMITS.tabNfcCard),
       minimumSpend,
+      ticketPrice,
     }
     updateParty(activeParty.id, party => ({
       ...party,

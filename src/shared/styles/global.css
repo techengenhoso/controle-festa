@@ -417,15 +417,36 @@ button:disabled {
 }
 .totals {
 	display: grid;
-	gap: 10px;
+	gap: 8px;
 	margin-bottom: 14px;
-}
-.totals strong {
+	padding: 16px;
 	border-radius: 18px;
-	padding: 14px;
 	background: #2c2c2e;
 	color: #f5f5f7;
 	border: 1px solid #3a3a3c;
+}
+.totals-header {
+	padding-bottom: 12px;
+	margin-bottom: 4px;
+	border-bottom: 1px solid #3a3a3c;
+}
+.totals-header h2 {
+	margin: 0;
+}
+.totals > strong {
+	font-size: 0.9375rem;
+	font-weight: 600;
+	color: #b1b1b8;
+}
+
+.amount-due {
+	color: #a8d5ff;
+	font-size: 1.125rem;
+}
+
+.totals-header h2,
+.totals-header .amount-due {
+	font-size: clamp(1.375rem, 5vw, 1.75rem);
 }
 
 @media (min-width: 860px) {
@@ -456,9 +477,6 @@ button:disabled {
 	}
 	.form-inline {
 		grid-template-columns: 1fr 1fr auto;
-	}
-	.totals {
-		grid-template-columns: 1fr 1fr;
 	}
 }
 
@@ -596,10 +614,38 @@ button:disabled {
 		max-height: calc(100svh - 40px);
 	}
 }
+.balance-card {
+	display: grid;
+	grid-template-columns: minmax(0, 1fr) auto;
+}
 .balance-summary {
+	grid-column: 1 / -1;
 	display: grid;
 	gap: 4px;
+	margin: 0;
+	color: #b1b1b8;
 }
-.balance-summary span {
-	display: block;
+.balance-summary dd {
+	margin: 0;
+}
+.balance-row {
+	display: grid;
+	grid-template-columns: minmax(0, 1fr) auto;
+	gap: 8px;
+	align-items: baseline;
+}
+.balance-row > :last-child {
+	text-align: right;
+}
+.balance-tab-name {
+	overflow-wrap: anywhere;
+}
+.balance-payment {
+	display: grid;
+	line-height: 1;
+	text-align: right;
+}
+.balance-payment small {
+	font-size: 0.75rem;
+	color: #b1b1b8;
 }
